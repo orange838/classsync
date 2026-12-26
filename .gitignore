@@ -24,3 +24,6 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# 对话存档（仅本地保留，不入库）
+对话存档-*.md
